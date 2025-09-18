@@ -1,0 +1,21 @@
+.wave {
+  position: absolute;
+  bottom: 0;
+  width: 200%;
+  height: 200%;
+  background: rgba(56, 189, 248, 0.7); /* sky-400 */
+  border-radius: 35%;
+  animation: wave 4s infinite linear;
+}
+
+@keyframes wave {
+  0% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateX(-25%) translateY(5%) rotate(5deg);
+  }
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(0deg);
+  }
+}
